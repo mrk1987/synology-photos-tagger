@@ -10,3 +10,7 @@ __pycache__/
 .venv/
 build/
 dist/
+
+# Secrets: local-only, never committed (/.secrets convention)
+/.secrets/*
+!/.secrets/.gitkeep
